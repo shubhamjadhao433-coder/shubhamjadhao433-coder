@@ -121,6 +121,8 @@ I architect, build, and deploy full-stack SaaS, e-commerce, and AI-powered appli
   </tbody>
 </table>
 
+**👉 [Explore all 10+ live repositories here](https://github.com/shubhamjadhao433-coder?tab=repositories)**
+
 <!--
 Additional Project Slots (To Be Added Later — Uncomment & Fill When Ready):
     <tr>
@@ -152,12 +154,6 @@ Additional Project Slots (To Be Added Later — Uncomment & Fill When Ready):
 ---
 
 ## 🛠️ Tech Stack & Workflows
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite,nodejs,express,supabase,postgres,firebase,postman,git,github,vercel&theme=dark" alt="Tech Stack Icons" />
-</div>
-
-<br />
 
 ### 💻 Frontend & Mobile
 ![React 19](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
